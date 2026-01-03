@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    { "data": { "id": "BBCA", "label": "Bank Central Asia", "type": "emiten" } },
+    { "data": { "id": "BBRI", "label": "Bank Rakyat Indonesia", "type": "emiten" } },
+    { "data": { "id": "TLKM", "label": "Telkom Indonesia", "type": "emiten" } },
+
+    { "data": { "id": "BMRI", "label": "BMRI", "type": "emiten" } },
+    { "data": { "id": "BBNI", "label": "BBNI", "type": "emiten" } },
+    { "data": { "id": "ASII", "label": "ASII", "type": "emiten" } },
+    { "data": { "id": "UNVR", "label": "UNVR", "type": "emiten" } },
+    { "data": { "id": "ICBP", "label": "ICBP", "type": "emiten" } },
+    { "data": { "id": "INDF", "label": "INDF", "type": "emiten" } },
+    { "data": { "id": "PGAS", "label": "PGAS", "type": "emiten" } },
+
+    { "data": { "id": "DIR_BBCA_1", "label": "Jahja Setiaatmadja", "type": "direksi" } },
+    { "data": { "id": "DIR_BBRI_1", "label": "Sunarso", "type": "direksi" } },
+    { "data": { "id": "DIR_TLKM_1", "label": "Ririek Adriansyah", "type": "direksi" } },
+
+    { "data": { "id": "DIR_BMRI_1", "label": "Direktur Utama BMRI", "type": "direksi" } },
+    { "data": { "id": "DIR_BBNI_1", "label": "Direktur Utama BBNI", "type": "direksi" } },
+    { "data": { "id": "DIR_ASII_1", "label": "Direktur Utama ASII", "type": "direksi" } },
+    { "data": { "id": "DIR_UNVR_1", "label": "Direktur Utama UNVR", "type": "direksi" } },
+    { "data": { "id": "DIR_ICBP_1", "label": "Direktur Utama ICBP", "type": "direksi" } },
+    { "data": { "id": "DIR_INDF_1", "label": "Direktur Utama INDF", "type": "direksi" } },
+    { "data": { "id": "DIR_PGAS_1", "label": "Direktur Utama PGAS", "type": "direksi" } },
+
+    { "data": { "id": "KOM_BBCA_1", "label": "Djohan Emir Setijoso", "type": "komisaris" } },
+    { "data": { "id": "KOM_BBRI_1", "label": "Lodewijk F Paulus", "type": "komisaris" } },
+    { "data": { "id": "KOM_TLKM_1", "label": "Bambang P S Brodjonegoro", "type": "komisaris" } },
+
+    { "data": { "id": "KOM_BMRI_1", "label": "Komisaris Utama BMRI", "type": "komisaris" } },
+    { "data": { "id": "KOM_BBNI_1", "label": "Komisaris Utama BBNI", "type": "komisaris" } },
+    { "data": { "id": "KOM_ASII_1", "label": "Komisaris Utama ASII", "type": "komisaris" } },
+    { "data": { "id": "KOM_UNVR_1", "label": "Komisaris Utama UNVR", "type": "komisaris" } },
+    { "data": { "id": "KOM_ICBP_1", "label": "Komisaris Utama ICBP", "type": "komisaris" } },
+    { "data": { "id": "KOM_INDF_1", "label": "Komisaris Utama INDF", "type": "komisaris" } },
+    { "data": { "id": "KOM_PGAS_1", "label": "Komisaris Utama PGAS", "type": "komisaris" } },
+
+    { "data": { "id": "INV_DJARUM", "label": "Djarum Group", "type": "investor" } },
+    { "data": { "id": "INV_PEMERINTAH", "label": "Pemerintah RI", "type": "investor" } },
+    { "data": { "id": "INV_PUBLIK", "label": "Publik", "type": "investor" } },
+
+    { "data": { "id": "SUB_BCA_FIN", "label": "BCA Finance", "type": "anak_usaha" } },
+    { "data": { "id": "SUB_BRILINK", "label": "BRI Link", "type": "anak_usaha" } },
+    { "data": { "id": "SUB_TSEL", "label": "Telkomsel", "type": "anak_usaha" } }
+  ],
+
+  "edges": [
+    { "data": { "source": "DIR_BBCA_1", "target": "BBCA", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_BBRI_1", "target": "BBRI", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_TLKM_1", "target": "TLKM", "relation": "DIRECTOR_OF", "value": null } },
+
+    { "data": { "source": "DIR_BMRI_1", "target": "BMRI", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_BBNI_1", "target": "BBNI", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_ASII_1", "target": "ASII", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_UNVR_1", "target": "UNVR", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_ICBP_1", "target": "ICBP", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_INDF_1", "target": "INDF", "relation": "DIRECTOR_OF", "value": null } },
+    { "data": { "source": "DIR_PGAS_1", "target": "PGAS", "relation": "DIRECTOR_OF", "value": null } },
+
+    { "data": { "source": "KOM_BBCA_1", "target": "BBCA", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_BBRI_1", "target": "BBRI", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_TLKM_1", "target": "TLKM", "relation": "COMMISSIONER_OF", "value": null } },
+
+    { "data": { "source": "KOM_BMRI_1", "target": "BMRI", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_BBNI_1", "target": "BBNI", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_ASII_1", "target": "ASII", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_UNVR_1", "target": "UNVR", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_ICBP_1", "target": "ICBP", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_INDF_1", "target": "INDF", "relation": "COMMISSIONER_OF", "value": null } },
+    { "data": { "source": "KOM_PGAS_1", "target": "PGAS", "relation": "COMMISSIONER_OF", "value": null } },
+
+    { "data": { "source": "INV_DJARUM", "target": "BBCA", "relation": "OWNS", "value": 54.94 } },
+    { "data": { "source": "INV_PEMERINTAH", "target": "BBRI", "relation": "OWNS", "value": 53.19 } },
+    { "data": { "source": "INV_PEMERINTAH", "target": "TLKM", "relation": "OWNS", "value": 52.09 } },
+    { "data": { "source": "INV_PUBLIK", "target": "BBCA", "relation": "OWNS", "value": 45.06 } },
+
+    { "data": { "source": "BBCA", "target": "SUB_BCA_FIN", "relation": "SUBSIDIARY", "value": 99.0 } },
+    { "data": { "source": "BBRI", "target": "SUB_BRILINK", "relation": "SUBSIDIARY", "value": 100.0 } },
+    { "data": { "source": "TLKM", "target": "SUB_TSEL", "relation": "SUBSIDIARY", "value": 65.0 } }
+  ]
+}
